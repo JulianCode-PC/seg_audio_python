@@ -1,0 +1,471 @@
+[
+  {
+    "index": 1,
+    "file": "001.mp3",
+    "start_sec": 0.637,
+    "end_sec": 1.645,
+    "duration_sec": 1.008
+  },
+  {
+    "index": 2,
+    "file": "002.mp3",
+    "start_sec": 2.178,
+    "end_sec": 3.011,
+    "duration_sec": 0.834
+  },
+  {
+    "index": 3,
+    "file": "003.mp3",
+    "start_sec": 3.23,
+    "end_sec": 4.126,
+    "duration_sec": 0.896
+  },
+  {
+    "index": 4,
+    "file": "004.mp3",
+    "start_sec": 4.281,
+    "end_sec": 5.101,
+    "duration_sec": 0.821
+  },
+  {
+    "index": 5,
+    "file": "005.mp3",
+    "start_sec": 5.56,
+    "end_sec": 6.56,
+    "duration_sec": 1.0
+  },
+  {
+    "index": 6,
+    "file": "006.mp3",
+    "start_sec": 6.825,
+    "end_sec": 10.782,
+    "duration_sec": 3.957
+  },
+  {
+    "index": 7,
+    "file": "007.mp3",
+    "start_sec": 11.611,
+    "end_sec": 13.474,
+    "duration_sec": 1.863
+  },
+  {
+    "index": 8,
+    "file": "008.mp3",
+    "start_sec": 14.035,
+    "end_sec": 14.983,
+    "duration_sec": 0.948
+  },
+  {
+    "index": 9,
+    "file": "009.mp3",
+    "start_sec": 15.119,
+    "end_sec": 16.064,
+    "duration_sec": 0.945
+  },
+  {
+    "index": 10,
+    "file": "010.mp3",
+    "start_sec": 17.2,
+    "end_sec": 17.771,
+    "duration_sec": 0.572
+  },
+  {
+    "index": 11,
+    "file": "011.mp3",
+    "start_sec": 18.173,
+    "end_sec": 18.837,
+    "duration_sec": 0.664
+  },
+  {
+    "index": 12,
+    "file": "012.mp3",
+    "start_sec": 19.242,
+    "end_sec": 19.854,
+    "duration_sec": 0.612
+  },
+  {
+    "index": 13,
+    "file": "013.mp3",
+    "start_sec": 20.337,
+    "end_sec": 21.008,
+    "duration_sec": 0.671
+  },
+  {
+    "index": 14,
+    "file": "014.mp3",
+    "start_sec": 21.343,
+    "end_sec": 21.98,
+    "duration_sec": 0.637
+  },
+  {
+    "index": 15,
+    "file": "015.mp3",
+    "start_sec": 22.592,
+    "end_sec": 23.246,
+    "duration_sec": 0.654
+  },
+  {
+    "index": 16,
+    "file": "016.mp3",
+    "start_sec": 23.608,
+    "end_sec": 24.238,
+    "duration_sec": 0.63
+  },
+  {
+    "index": 17,
+    "file": "017.mp3",
+    "start_sec": 24.768,
+    "end_sec": 25.367,
+    "duration_sec": 0.6
+  },
+  {
+    "index": 18,
+    "file": "018.mp3",
+    "start_sec": 25.839,
+    "end_sec": 26.394,
+    "duration_sec": 0.555
+  },
+  {
+    "index": 19,
+    "file": "019.mp3",
+    "start_sec": 27.003,
+    "end_sec": 27.561,
+    "duration_sec": 0.558
+  },
+  {
+    "index": 20,
+    "file": "020.mp3",
+    "start_sec": 27.937,
+    "end_sec": 28.663,
+    "duration_sec": 0.726
+  },
+  {
+    "index": 21,
+    "file": "021.mp3",
+    "start_sec": 29.167,
+    "end_sec": 29.872,
+    "duration_sec": 0.705
+  },
+  {
+    "index": 22,
+    "file": "022.mp3",
+    "start_sec": 30.214,
+    "end_sec": 30.902,
+    "duration_sec": 0.689
+  },
+  {
+    "index": 23,
+    "file": "023.mp3",
+    "start_sec": 31.37,
+    "end_sec": 31.996,
+    "duration_sec": 0.626
+  },
+  {
+    "index": 24,
+    "file": "024.mp3",
+    "start_sec": 32.465,
+    "end_sec": 33.062,
+    "duration_sec": 0.597
+  },
+  {
+    "index": 25,
+    "file": "025.mp3",
+    "start_sec": 33.654,
+    "end_sec": 34.317,
+    "duration_sec": 0.663
+  },
+  {
+    "index": 26,
+    "file": "026.mp3",
+    "start_sec": 34.834,
+    "end_sec": 35.419,
+    "duration_sec": 0.585
+  },
+  {
+    "index": 27,
+    "file": "027.mp3",
+    "start_sec": 35.961,
+    "end_sec": 36.617,
+    "duration_sec": 0.656
+  },
+  {
+    "index": 28,
+    "file": "028.mp3",
+    "start_sec": 36.929,
+    "end_sec": 37.561,
+    "duration_sec": 0.632
+  },
+  {
+    "index": 29,
+    "file": "029.mp3",
+    "start_sec": 38.018,
+    "end_sec": 38.708,
+    "duration_sec": 0.69
+  },
+  {
+    "index": 30,
+    "file": "030.mp3",
+    "start_sec": 39.127,
+    "end_sec": 39.715,
+    "duration_sec": 0.587
+  },
+  {
+    "index": 31,
+    "file": "031.mp3",
+    "start_sec": 40.34,
+    "end_sec": 40.937,
+    "duration_sec": 0.598
+  },
+  {
+    "index": 32,
+    "file": "032.mp3",
+    "start_sec": 41.412,
+    "end_sec": 41.947,
+    "duration_sec": 0.534
+  },
+  {
+    "index": 33,
+    "file": "033.mp3",
+    "start_sec": 42.603,
+    "end_sec": 43.212,
+    "duration_sec": 0.608
+  },
+  {
+    "index": 34,
+    "file": "034.mp3",
+    "start_sec": 43.61,
+    "end_sec": 44.186,
+    "duration_sec": 0.577
+  },
+  {
+    "index": 35,
+    "file": "035.mp3",
+    "start_sec": 44.753,
+    "end_sec": 45.393,
+    "duration_sec": 0.641
+  },
+  {
+    "index": 36,
+    "file": "036.mp3",
+    "start_sec": 45.739,
+    "end_sec": 46.346,
+    "duration_sec": 0.608
+  },
+  {
+    "index": 37,
+    "file": "037.mp3",
+    "start_sec": 46.79,
+    "end_sec": 47.458,
+    "duration_sec": 0.668
+  },
+  {
+    "index": 38,
+    "file": "038.mp3",
+    "start_sec": 47.874,
+    "end_sec": 48.479,
+    "duration_sec": 0.605
+  },
+  {
+    "index": 39,
+    "file": "039.mp3",
+    "start_sec": 49.108,
+    "end_sec": 49.818,
+    "duration_sec": 0.71
+  },
+  {
+    "index": 40,
+    "file": "040.mp3",
+    "start_sec": 50.118,
+    "end_sec": 50.812,
+    "duration_sec": 0.695
+  },
+  {
+    "index": 41,
+    "file": "041.mp3",
+    "start_sec": 51.398,
+    "end_sec": 52.059,
+    "duration_sec": 0.661
+  },
+  {
+    "index": 42,
+    "file": "042.mp3",
+    "start_sec": 52.488,
+    "end_sec": 53.071,
+    "duration_sec": 0.583
+  },
+  {
+    "index": 43,
+    "file": "043.mp3",
+    "start_sec": 53.653,
+    "end_sec": 54.325,
+    "duration_sec": 0.672
+  },
+  {
+    "index": 44,
+    "file": "044.mp3",
+    "start_sec": 54.753,
+    "end_sec": 55.301,
+    "duration_sec": 0.548
+  },
+  {
+    "index": 45,
+    "file": "045.mp3",
+    "start_sec": 55.945,
+    "end_sec": 56.603,
+    "duration_sec": 0.658
+  },
+  {
+    "index": 46,
+    "file": "046.mp3",
+    "start_sec": 57.07,
+    "end_sec": 57.629,
+    "duration_sec": 0.559
+  },
+  {
+    "index": 47,
+    "file": "047.mp3",
+    "start_sec": 58.242,
+    "end_sec": 58.893,
+    "duration_sec": 0.65
+  },
+  {
+    "index": 48,
+    "file": "048.mp3",
+    "start_sec": 59.448,
+    "end_sec": 59.933,
+    "duration_sec": 0.485
+  },
+  {
+    "index": 49,
+    "file": "049.mp3",
+    "start_sec": 60.65,
+    "end_sec": 61.143,
+    "duration_sec": 0.493
+  },
+  {
+    "index": 50,
+    "file": "050.mp3",
+    "start_sec": 61.595,
+    "end_sec": 62.124,
+    "duration_sec": 0.529
+  },
+  {
+    "index": 51,
+    "file": "051.mp3",
+    "start_sec": 62.752,
+    "end_sec": 63.292,
+    "duration_sec": 0.54
+  },
+  {
+    "index": 52,
+    "file": "052.mp3",
+    "start_sec": 63.662,
+    "end_sec": 64.258,
+    "duration_sec": 0.596
+  },
+  {
+    "index": 53,
+    "file": "053.mp3",
+    "start_sec": 64.643,
+    "end_sec": 65.281,
+    "duration_sec": 0.638
+  },
+  {
+    "index": 54,
+    "file": "054.mp3",
+    "start_sec": 65.504,
+    "end_sec": 66.26,
+    "duration_sec": 0.756
+  },
+  {
+    "index": 55,
+    "file": "055.mp3",
+    "start_sec": 66.548,
+    "end_sec": 67.318,
+    "duration_sec": 0.77
+  },
+  {
+    "index": 56,
+    "file": "056.mp3",
+    "start_sec": 67.722,
+    "end_sec": 68.26,
+    "duration_sec": 0.538
+  },
+  {
+    "index": 57,
+    "file": "057.mp3",
+    "start_sec": 68.766,
+    "end_sec": 69.366,
+    "duration_sec": 0.6
+  },
+  {
+    "index": 58,
+    "file": "058.mp3",
+    "start_sec": 69.775,
+    "end_sec": 70.325,
+    "duration_sec": 0.55
+  },
+  {
+    "index": 59,
+    "file": "059.mp3",
+    "start_sec": 70.89,
+    "end_sec": 71.514,
+    "duration_sec": 0.624
+  },
+  {
+    "index": 60,
+    "file": "060.mp3",
+    "start_sec": 71.971,
+    "end_sec": 72.507,
+    "duration_sec": 0.536
+  },
+  {
+    "index": 61,
+    "file": "061.mp3",
+    "start_sec": 73.163,
+    "end_sec": 73.781,
+    "duration_sec": 0.618
+  },
+  {
+    "index": 62,
+    "file": "062.mp3",
+    "start_sec": 74.169,
+    "end_sec": 74.846,
+    "duration_sec": 0.677
+  },
+  {
+    "index": 63,
+    "file": "063.mp3",
+    "start_sec": 75.222,
+    "end_sec": 75.881,
+    "duration_sec": 0.659
+  },
+  {
+    "index": 64,
+    "file": "064.mp3",
+    "start_sec": 76.323,
+    "end_sec": 77.058,
+    "duration_sec": 0.735
+  },
+  {
+    "index": 65,
+    "file": "065.mp3",
+    "start_sec": 77.471,
+    "end_sec": 78.202,
+    "duration_sec": 0.73
+  },
+  {
+    "index": 66,
+    "file": "066.mp3",
+    "start_sec": 78.636,
+    "end_sec": 79.166,
+    "duration_sec": 0.53
+  },
+  {
+    "index": 67,
+    "file": "067.mp3",
+    "start_sec": 79.816,
+    "end_sec": 80.397,
+    "duration_sec": 0.58
+  }
+]
